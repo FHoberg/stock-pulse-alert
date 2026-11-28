@@ -1,15 +1,5 @@
 {
   "seen": [
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001575872-26-000679",
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001213900-26-107608",
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001193125-26-417064",
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001193125-26-417062",
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001493152-26-046165",
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001193125-26-417059",
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0000731012-26-000052",
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001493152-26-046163",
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001637459-26-000069",
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001193125-26-417038",
     "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001104659-26-114390",
     "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001104659-26-114389",
     "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001104659-26-114388",
@@ -4999,6 +4989,16 @@
     "Trump::https://www.trumpstruth.org/statuses/43753",
     "Trump::https://www.trumpstruth.org/statuses/43752",
     "Trump::https://www.trumpstruth.org/statuses/43751",
-    "Fed::https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm"
+    "Fed::https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
+    "Trump::https://www.trumpstruth.org/statuses/43771",
+    "Trump::https://www.trumpstruth.org/statuses/43772",
+    "Trump::https://www.trumpstruth.org/statuses/43770",
+    "Trump::https://www.trumpstruth.org/statuses/43769",
+    "Trump::https://www.trumpstruth.org/statuses/43763",
+    "Trump::https://www.trumpstruth.org/statuses/43764",
+    "Trump::https://www.trumpstruth.org/statuses/43765",
+    "Trump::https://www.trumpstruth.org/statuses/43766",
+    "Trump::https://www.trumpstruth.org/statuses/43767",
+    "Trump::https://www.trumpstruth.org/statuses/43768"
   ]
 }
