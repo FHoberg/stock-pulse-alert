@@ -1,16 +1,5 @@
 {
   "seen": [
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001493152-26-046676",
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001193125-26-419614",
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0000950103-26-015460",
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001104659-26-115173",
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001286681-26-000039",
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001213900-26-108624",
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001493152-26-046667",
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0000049071-26-000060",
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001753926-26-001929",
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001104659-26-115162",
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001193125-26-419609",
     "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001104659-26-115161",
     "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001140361-26-039336",
     "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001437749-26-032542",
@@ -4999,6 +4988,17 @@
     "Trump::https://www.trumpstruth.org/statuses/43844",
     "Trump::https://www.trumpstruth.org/statuses/43842",
     "Trump::https://www.trumpstruth.org/statuses/43843",
-    "Trump::https://www.trumpstruth.org/statuses/43841"
+    "Trump::https://www.trumpstruth.org/statuses/43841",
+    "Trump::https://www.trumpstruth.org/statuses/43868",
+    "Trump::https://www.trumpstruth.org/statuses/43865",
+    "Trump::https://www.trumpstruth.org/statuses/43866",
+    "Trump::https://www.trumpstruth.org/statuses/43867",
+    "Trump::https://www.trumpstruth.org/statuses/43863",
+    "Trump::https://www.trumpstruth.org/statuses/43864",
+    "Trump::https://www.trumpstruth.org/statuses/43862",
+    "Trump::https://www.trumpstruth.org/statuses/43860",
+    "Trump::https://www.trumpstruth.org/statuses/43861",
+    "Trump::https://www.trumpstruth.org/statuses/43858",
+    "Trump::https://www.trumpstruth.org/statuses/43859"
   ]
 }
