@@ -1,13 +1,5 @@
 {
   "seen": [
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001140361-26-039761",
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001193125-26-422895",
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001535929-26-000179",
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001104659-26-116250",
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001493152-26-047243",
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001493152-26-047242",
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001829126-26-011186",
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001104659-26-116248",
     "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001213900-26-109850",
     "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0000776901-26-000152",
     "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001193125-26-422891",
@@ -4999,6 +4991,14 @@
     "Trump::https://www.trumpstruth.org/statuses/43937",
     "Trump::https://www.trumpstruth.org/statuses/43936",
     "Trump::https://www.trumpstruth.org/statuses/43935",
-    "Trump::https://www.trumpstruth.org/statuses/43934"
+    "Trump::https://www.trumpstruth.org/statuses/43934",
+    "Trump::https://www.trumpstruth.org/statuses/43946",
+    "Trump::https://www.trumpstruth.org/statuses/43945",
+    "Trump::https://www.trumpstruth.org/statuses/43944",
+    "Trump::https://www.trumpstruth.org/statuses/43943",
+    "Trump::https://www.trumpstruth.org/statuses/43942",
+    "Trump::https://www.trumpstruth.org/statuses/43941",
+    "Trump::https://www.trumpstruth.org/statuses/43940",
+    "Trump::https://www.trumpstruth.org/statuses/43939"
   ]
 }
