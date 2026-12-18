@@ -1,6 +1,5 @@
 {
   "seen": [
-    "Trump::https://www.trumpstruth.org/statuses/42503",
     "Trump::https://www.trumpstruth.org/statuses/42497",
     "Trump::https://www.trumpstruth.org/statuses/42498",
     "Trump::https://www.trumpstruth.org/statuses/42483",
@@ -4999,6 +4998,7 @@
     "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001193125-26-501439",
     "Fed::https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
     "Trump::https://www.trumpstruth.org/statuses/43978",
-    "NIST::https://www.nist.gov/node/1923551"
+    "NIST::https://www.nist.gov/node/1923551",
+    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001104659-26-138569"
   ]
 }
