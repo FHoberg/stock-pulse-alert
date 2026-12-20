@@ -1,7 +1,5 @@
 {
   "seen": [
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001062993-26-005431",
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001603923-26-000118",
     "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001214659-26-013084",
     "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001493152-26-047766",
     "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001213900-26-111052",
@@ -4999,6 +4997,8 @@
     "Trump::https://www.trumpstruth.org/statuses/43998",
     "Trump::https://www.trumpstruth.org/statuses/43993",
     "Trump::https://www.trumpstruth.org/statuses/43994",
-    "Trump::https://www.trumpstruth.org/statuses/43995"
+    "Trump::https://www.trumpstruth.org/statuses/43995",
+    "Trump::https://www.trumpstruth.org/statuses/43999",
+    "Trump::https://www.trumpstruth.org/statuses/44000"
   ]
 }
