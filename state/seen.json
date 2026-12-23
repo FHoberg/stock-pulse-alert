@@ -1,6 +1,5 @@
 {
   "seen": [
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001213900-26-111421",
     "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001140361-26-040380",
     "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0000891482-26-000044",
     "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001140361-26-040375",
@@ -4999,6 +4998,7 @@
     "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001104659-26-140132",
     "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001628280-26-080928",
     "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0001193125-26-506926",
-    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0000102212-26-000047"
+    "SEC 8-K::urn:tag:sec.gov,2008:accession-number=0000102212-26-000047",
+    "Trump::https://www.trumpstruth.org/statuses/44040"
   ]
 }
